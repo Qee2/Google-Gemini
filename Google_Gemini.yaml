@@ -5,9 +5,9 @@
 # DESCRIPTION: 合并 Google 与 Gemini 规则
 # DOMAIN: 3
 # DOMAIN-KEYWORD: 5
-# DOMAIN-SUFFIX: 30
+# DOMAIN-SUFFIX: 31
 # IP-CIDR: 2
-# TOTAL: 40
+# TOTAL: 41
 
 payload:
   # ── Gemini (from blackmatrix7) ──
@@ -19,6 +19,7 @@ payload:
   - DOMAIN-SUFFIX,deepmind.google
   - DOMAIN-SUFFIX,gemini.google.com
   - DOMAIN-SUFFIX,generativeai.google
+  - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,apis.google.com
   - DOMAIN-KEYWORD,colab
