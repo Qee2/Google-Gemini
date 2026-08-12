@@ -12,7 +12,7 @@
 payload:
   # ── Google & Gemini ──
   - DOMAIN-SUFFIX,deepmind.com
-  - DOMAIN-SUFFIX,antigravity-unleash.goog
+  - DOMAIN-SUFFIX,goog
   - DOMAIN-KEYWORD,colab
   - DOMAIN-KEYWORD,developerprofiles
   - DOMAIN-KEYWORD,generativelanguage
